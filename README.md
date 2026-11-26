@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**d-mohammad-bio/d-mohammad-bio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi, I'm Doha 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Bioinformatics | Computational Biology | Genomics
+
+I'm interested in applying computational approaches to biological research, particularly in genomics, proteomics, immunoinformatics, and computational vaccine development.
+
+## 🔬 Research Interests
+
+- Computational genomics
+- Proteomics and immunoinformatics
+- RNA-based vaccine design
+- Pathogen biology and host–pathogen interactions
+- Computational vaccine development
+
+## 💻 Technical Skills
+
+**Programming Languages**
+- Python
+- R
+
+**Bioinformatics**
+- Bioconductor
+- DNA and protein sequence analysis
+- BLAST
+
+**Tools**
+- Git and GitHub
+- Linux command line
+
+## 📚 Currently Learning
+
+- Python for bioinformatics
+- R and Bioconductor
+- Genomics and transcriptomics
+- Reproducible computational workflows
+
+## 🧬 Projects
+
+I'm working on practical bioinformatics projects involving sequence analysis, computational biology, and immunoinformatics.
+
+Explore my repositories to see my code, workflows, and documented analyses.
+
+
+
