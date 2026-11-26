@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="Bioinformatics banner">
+</p>
 
 # Hi, I'm Doha 👋
 
